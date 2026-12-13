@@ -20,8 +20,7 @@ I am honored to have been awarded the Baidu PhD Fellowship (2023) and the DAAD A
 
 
 
-![Wenhao Wu's GitHub stats](https://github-readme-stats.vercel.app/api?username=whwu95&show_icons=true&theme=default&hide=contribs,prs&count_private=true&include_all_commits=true&show_owner=ture)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=whwu95&layout=compact)
+
 
 
 
